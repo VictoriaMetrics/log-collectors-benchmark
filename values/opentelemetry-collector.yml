@@ -8,7 +8,7 @@ presets:
 config:
   exporters:
     debug: { }
-    otlphttp:
+    otlp_http:
       logs_endpoint: http://log-verifier.monitoring.svc.cluster.local.:8080/insert/opentelemetry/v1/logs
       headers:
         VL-Extra-Fields: collector=opentelemetry-collector
@@ -24,7 +24,7 @@ config:
       limit_percentage: 80
       spike_limit_percentage: 25
   receivers:
-    filelog:
+    file_log:
       include:
         - /var/log/pods/log-generator_*/*/*.log
       include_file_name: false
@@ -44,12 +44,12 @@ config:
     pipelines:
       logs:
         exporters:
-          - otlphttp
+          - otlp_http
         processors:
           - memory_limiter
           - batch
         receivers:
-          - filelog
+          - file_log
 
 resources:
   limits:

@@ -17,7 +17,6 @@ daemonset:
             - container: ~
           prospector:
             scanner:
-              fingerprint.enabled: true
               symlinks: true
           file_identity.fingerprint: ~
           processors:
