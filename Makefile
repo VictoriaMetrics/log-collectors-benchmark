@@ -10,8 +10,8 @@ bench-down-all:
 	kind delete cluster --name $(CLUSTER_NAME)
 
 bench-up-monitoring: create-cluster update-helm-repos build-log-verifier
-	$(HELM) upgrade --install --wait vmo vm/victoria-metrics-operator --namespace monitoring --create-namespace
-	$(HELM) upgrade --install --wait vms vm/victoria-metrics-k8s-stack --namespace monitoring --values ./values/vm-metrics-stack.yml
+	$(HELM) upgrade --install --wait vmo vm/victoria-metrics-operator --version 0.69.0 --namespace monitoring --create-namespace
+	$(HELM) upgrade --install --wait vms vm/victoria-metrics-k8s-stack --version 0.100.2 --namespace monitoring --values ./values/vm-metrics-stack.yml
 
 	$(KUBECTL) apply -f ./grafana/configmap.yml
 	$(KUBECTL) apply -f ./log-verifier/manifests.yml
