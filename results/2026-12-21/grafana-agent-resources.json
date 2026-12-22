@@ -1,0 +1,11 @@
+{
+  "Collector": "grafana-agent",
+  "Version": "v0.44.2",
+  "Success": true,
+  "Throughput": 10096,
+  "AvgCPUUsage": 0.31005960566939894,
+  "MaxMemory": 62738432,
+  "AvgMemory": 57619640,
+  "NetworkBytesPerLog": 55,
+  "Lost": 0
+}

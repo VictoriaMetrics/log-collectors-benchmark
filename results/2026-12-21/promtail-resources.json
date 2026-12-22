@@ -1,0 +1,11 @@
+{
+  "Collector": "promtail",
+  "Version": "v3.5.1",
+  "Success": true,
+  "Throughput": 10151,
+  "AvgCPUUsage": 0.3867507240169179,
+  "MaxMemory": 56467456,
+  "AvgMemory": 50644119,
+  "NetworkBytesPerLog": 55,
+  "Lost": 0
+}

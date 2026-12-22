@@ -1,0 +1,11 @@
+{
+  "Collector": "opentelemetry-collector",
+  "Version": "v0.167.0",
+  "Success": true,
+  "Throughput": 56078,
+  "AvgCPUUsage": 0.4913258278935185,
+  "MaxMemory": 192860160,
+  "AvgMemory": 135680170,
+  "NetworkBytesPerLog": 87,
+  "Lost": 0
+}

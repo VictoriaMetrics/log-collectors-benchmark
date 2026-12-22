@@ -1,0 +1,11 @@
+{
+  "Collector": "fluentd",
+  "Version": "v1.20",
+  "Success": true,
+  "Throughput": 5717,
+  "AvgCPUUsage": 0.2682406837301587,
+  "MaxMemory": 271695872,
+  "AvgMemory": 188372699,
+  "NetworkBytesPerLog": 46,
+  "Lost": 0
+}

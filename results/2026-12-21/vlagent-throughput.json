@@ -1,0 +1,11 @@
+{
+  "Collector": "vlagent",
+  "Version": "v1.56.0",
+  "Success": true,
+  "Throughput": 172410,
+  "AvgCPUUsage": 0.4705488025089603,
+  "MaxMemory": 55975936,
+  "AvgMemory": 38982087,
+  "NetworkBytesPerLog": 36,
+  "Lost": 0
+}

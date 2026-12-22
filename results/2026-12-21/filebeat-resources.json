@@ -1,0 +1,11 @@
+{
+  "Collector": "filebeat",
+  "Version": "v9.6.0",
+  "Success": true,
+  "Throughput": 12390,
+  "AvgCPUUsage": 0.5290033596712018,
+  "MaxMemory": 138784768,
+  "AvgMemory": 90805734,
+  "NetworkBytesPerLog": 200,
+  "Lost": 7547
+}

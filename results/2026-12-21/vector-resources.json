@@ -1,0 +1,11 @@
+{
+  "Collector": "vector",
+  "Version": "v0.64.0",
+  "Success": true,
+  "Throughput": 10399,
+  "AvgCPUUsage": 0.26770202663465953,
+  "MaxMemory": 162635776,
+  "AvgMemory": 139973615,
+  "NetworkBytesPerLog": 40,
+  "Lost": 0
+}

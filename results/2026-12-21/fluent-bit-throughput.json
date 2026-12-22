@@ -1,0 +1,11 @@
+{
+  "Collector": "fluent-bit",
+  "Version": "v5.2.2",
+  "Success": true,
+  "Throughput": 49584,
+  "AvgCPUUsage": 0.5094756648578812,
+  "MaxMemory": 782012416,
+  "AvgMemory": 238883374,
+  "NetworkBytesPerLog": 44,
+  "Lost": 85906
+}

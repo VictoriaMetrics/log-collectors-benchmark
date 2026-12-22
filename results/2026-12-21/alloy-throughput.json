@@ -1,0 +1,11 @@
+{
+  "Collector": "alloy",
+  "Version": "v1.23.0",
+  "Success": true,
+  "Throughput": 45653,
+  "AvgCPUUsage": 0.4698090295833334,
+  "MaxMemory": 92434432,
+  "AvgMemory": 82074419,
+  "NetworkBytesPerLog": 106,
+  "Lost": 0
+}
